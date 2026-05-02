@@ -1,36 +1,61 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🏗️ VULT — The Brutal Architect
 
-## Getting Started
+![VULT Application Preview](/public/vult-character.png)
 
-First, run the development server:
+VULT is an AI-centric "System Architect" application that translates raw project ideas into structured JSON blueprints. It features a bold, high-contrast Neobrutalist design.
 
+**Built for: Wealthy People Stage 2 - Web & AI Creativity Challenge**
+
+## ✨ Features
+
+- **Strict JSON Output**: VULT enforces strict structured outputs (no conversational text). It generates comprehensive blueprints including:
+  - Project Name
+  - System Analysis
+  - Tech Stack Recommendations
+  - Database Schema Preview
+  - Execution Roadmap
+- **Neobrutalist UI**: Hard shadows, thick borders (`border-4 border-black`), striking color palette (`#FFD700`, `#FF69B4`), and a high-contrast layout.
+- **Dynamic AI Status Engine**: Visual state transitions (`[SYSTEM_IDLE]`, `[SYSTEM_THINKING]`, `[SYSTEM_CONSTRUCTING]`) mapped to the API fetch lifecycle.
+- **Auto-Model Fallback**: Connects to the OpenRouter API with a smart fallback mechanism that iterates through multiple free LLMs (Gemma, Qwen, Nemotron) to ensure high reliability.
+
+## 🛠️ Tech Stack
+
+- **Framework**: Next.js 16 (App Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS v4
+- **Fonts**: Archivo Black (Headings) & JetBrains Mono (Data/Mono)
+- **AI Integration**: OpenRouter API (`openrouter/auto`, `google/gemma-4-31b-it:free`, etc.)
+
+## 🚀 Getting Started
+
+### 1. Clone the repository
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/xinzzu/vult.git
+cd vult
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. Install Dependencies
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 3. Setup Environment Variables
+Create a `.env.local` file in the root of your project:
+```bash
+# ═══════════════════════════════════════════════════════════
+# VULT — API Configuration (OpenRouter FREE)
+# ═══════════════════════════════════════════════════════════
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+OPENROUTER_API_KEY=your_openrouter_api_key_here
+```
+*(Get a free key from [OpenRouter](https://openrouter.ai/keys))*
 
-## Learn More
+### 4. Run the Development Server
+```bash
+npm run dev
+```
+Open [http://localhost:3000](http://localhost:3000) with your browser to see VULT in action.
 
-To learn more about Next.js, take a look at the following resources:
+## 🤖 System Identity
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+VULT is not a chatbot. It acts exclusively as a blueprint engine. The application utilizes system prompts and strict JSON schema enforcement to guarantee consistent, high-quality architectural outputs without any conversational fluff.
